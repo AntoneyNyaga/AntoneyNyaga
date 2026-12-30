@@ -1,7 +1,7 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="waving hand"> I'm Antoney Nyaga</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Software+developer;C%23+%7C+PHP+%7C+React;I+write+about+leadership;A+bold+attempt+is+half+success" alt="Software developer. C#, PHP, React. I write about leadership.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Software+developer;C%23+%7C+PHP+%7C+React;I+write+about+leadership;A+bold+attempt+is+half+success" alt="Software Engineer C#, PHP, React. I write about leadership.">
 </p>
 
 <p align="center">

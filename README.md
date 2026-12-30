@@ -1,39 +1,61 @@
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="waving hand"> I'm Antoney Nyaga</h1>
 
-<h3 align="center">Hi<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I'm Antoney Nyaga</h3>
-
-<h3 align="center">A passionate Software developer</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=antoneynyaga" alt="antoneynyaga" /></a> </p>
-
-- 🔭 I’m currently working on **C# Projects**
-
-- 🌱 I’m currently learning **Laravel, React**
-
-- 📝 I regularly write articles on [Leadership](https://medium.com/@antoney_nyaga)
-
-- 💬 Ask me about **React, PHP, C#, Laravel**
-
-- 📫 How to reach me **antoneynyaga01@gmail.com**
-
-- ⚡ Fun fact **I'm a Leadership Enthusiast**
-
-- 🔭 Slogan: **A Bold Attempt is Half Success**
-
-<img align="center" alt="coding" width="400px" src="https://media.tenor.com/S59bPkT0pqcAAAAC/programming.gif"> 
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/antoneynyaga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="antoneynyaga" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/antoney-nyaga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="antoney-nyaga" height="30" width="40" /></a>
-<a href="https://fb.com/antoneynyaga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="antoneynyaga" height="30" width="40" /></a>
-<a href="https://instagram.com/antoneynyaga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="antoneynyaga" height="30" width="40" /></a>
-<a href="https://www.behance.net/antoneynyaga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="antoneynyaga" height="30" width="40" /></a>
-<a href="https://medium.com/@antoney_nyaga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@antoney_nyaga" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Software+developer;C%23+%7C+PHP+%7C+React;I+write+about+leadership;A+bold+attempt+is+half+success" alt="Software developer. C#, PHP, React. I write about leadership.">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/antoney-nyaga"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://medium.com/@antoney_nyaga"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://twitter.com/antoneynyaga"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.behance.net/antoneynyaga"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="mailto:antoneynyaga01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=antoneynyaga" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=antoneynyaga&" alt="antoneynyaga" /></p>
+### 👨‍💻 About me
+
+I'm a software developer who enjoys building useful things, and a leadership enthusiast who enjoys writing about what makes people and teams work.
+
+- 🔭 Building **C# projects**
+- 🌱 Going deeper into **Laravel** and **React**
+- 💬 Ask me about **React, PHP, C# and Laravel**
+- 📝 Writing about [leadership on Medium](https://medium.com/@antoney_nyaga)
+- 🚀 Motto: **A Bold Attempt is Half Success**
+
+### 🛠️ Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Project name](https://github.com/antoneynyaga) | One line on the problem it solves | C# |
+| [Project name](https://github.com/antoneynyaga) | One line on the problem it solves | Laravel |
+| [Project name](https://github.com/antoneynyaga) | One line on the problem it solves | React |
+
+### 🧰 Toolbox
+
+**Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,js,react,css,bootstrap,mysql,sqlite" alt="C#, .NET, PHP, Laravel, JavaScript, React, CSS, Bootstrap, MySQL, SQLite">
+</p>
+
+**Design**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ps,ai,xd" alt="Photoshop, Illustrator, Adobe XD">
+</p>
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=antoneynyaga" alt="GitHub contribution streak">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=antoneynyaga&layout=compact" alt="Most used languages">
+</p>
+
+---
+
+<p align="center"><i>Have an idea or a project in mind? <a href="mailto:antoneynyaga01@gmail.com">Let's talk.</a></i></p>
